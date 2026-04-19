@@ -21,3 +21,4 @@ Program oblicza średnią z podanych ocen i sprawdza, czy uczeń zaliczył przed
 ## Link do zadań python 
 https://www.programiz.com/online-compiler/0rXF95tYJ4qLM
 ## Link do zadań csharp
+https://www.programiz.com/online-compiler/0lKW3xJh4XY9k
